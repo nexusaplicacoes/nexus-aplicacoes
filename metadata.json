@@ -1,0 +1,6 @@
+{
+  "name": "Nexus Aplicações",
+  "description": "Portfólio Premium da Nexus Aplicações - Especializada em sistemas web, aplicativos mobile, automações, dashboards inteligentes e soluções digitais.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
